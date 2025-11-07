@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MelodyForge Telegram Bot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: radial-gradient(circle at top, #1f2937, #0f172a);
+        color: #f8fafc;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .card {
+        background: rgba(15, 23, 42, 0.85);
+        padding: 3rem;
+        border-radius: 18px;
+        max-width: 700px;
+        box-shadow: 0 20px 45px rgba(8, 47, 73, 0.35);
+      }
+      h1 {
+        font-size: 2.75rem;
+        margin-bottom: 1rem;
+        color: #60a5fa;
+      }
+      p {
+        line-height: 1.6;
+        font-size: 1.1rem;
+      }
+      .tagline {
+        font-style: italic;
+        margin-bottom: 1.5rem;
+        color: #a5b4fc;
+      }
+      .cta {
+        display: inline-block;
+        margin-top: 2rem;
+        padding: 0.75rem 1.5rem;
+        border-radius: 9999px;
+        background: linear-gradient(120deg, #38bdf8, #38f8bd);
+        color: #0f172a;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 0.2s ease;
+      }
+      .cta:hover {
+        transform: translateY(-2px);
+      }
+      .list {
+        margin: 1rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .list li::before {
+        content: "♪";
+        margin-right: 0.5rem;
+        color: #facc15;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>MelodyForge</h1>
+      <p class="tagline">Telegram-бот, который превращает музыкальные запросы в мгновенные загрузки.</p>
+      <p>
+        Базовый режим мгновенно находит и скачивает лучшие версии треков, а расширенный предлагает рекомендации, плейлисты и персональные миксы на основе Last.fm.
+      </p>
+      <ul class="list">
+        <li>Поиск и скачивание музыки через yt-dlp</li>
+        <li>Интеллектуальные подсказки и подборки для твоего настроения</li>
+        <li>SQLite-хранилище предпочтений и истории</li>
+      </ul>
+      <a class="cta" href="https://t.me/YOUR_MelodyForge_Bot">Запустить MelodyForge</a>
+    </div>
+  </body>
+</html>

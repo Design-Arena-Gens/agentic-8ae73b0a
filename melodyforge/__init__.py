@@ -1,0 +1,2 @@
+"""MelodyForge Telegram bot package."""
+
